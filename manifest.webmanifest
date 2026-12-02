@@ -1,0 +1,15 @@
+{
+  "name": "ATMAX Invoice Studio",
+  "short_name": "ATMAX Invoice",
+  "description": "Invoices for ATMAX Studios: packages, Ghana taxes, currency conversion and payment tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F2F2",
+  "theme_color": "#D3141B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
