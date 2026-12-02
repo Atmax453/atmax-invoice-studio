@@ -1,5 +1,5 @@
 /* ATMAX Invoice Studio: keeps the app working with no internet after the first visit. */
-const CACHE = "atmax-invoice-v1";
+const CACHE = "atmax-invoice-v2";
 const CORE = ["./", "index.html", "manifest.webmanifest", "vendor/html2canvas.min.js", "vendor/jspdf.umd.min.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
